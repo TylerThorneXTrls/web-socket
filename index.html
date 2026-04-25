@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>web socket page </h1>
+    <script>
+        const ws = new WebSocket(`wss://${location.host}localhost:8802`)
+
+        ws.addEventListener("open",()=>{
+            console.log("connection estblished")
+
+            ws.send("Hello there!")
+        })
+        
+    </script>
+    
+</body>
+</html>
